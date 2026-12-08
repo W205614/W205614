@@ -6,59 +6,31 @@
 
 </div>
 
-## 🔭 Focus
-
-- **可溯源 RAG**：检索网页与授权资料，把报告引用定位到原文片段，并保留证据不足的结论和局限供人工核对。
-- **Agent 编排与约束求解**：用 LangGraph 串联检索和工具调用，将预算、地点偏好、每日时窗与固定到离时间纳入行程规划。
-- **Java 业务集成**：Spring Boot 负责权限、业务校验和状态落库，Python Agent 负责检索、规划和模型工具调用，审核与交易确认由业务流程控制。
-- **可观测性与交付**：用 Prometheus 指标和 Loki 日志支撑故障调查，冻结取证窗口及工具回包，并以 Docker/OCI 镜像交付和验证应用。
-
 ## 🧩 Featured Projects
 
-| 项目 | 说明 | 技术 |
-| --- | --- | --- |
-| [DeepResearch](https://github.com/W205614/DeepResearch) | 研究报告工作台。检索网页或授权资料，生成带原文引用的草稿。读者可核查引用片段，由审核员确认后发布冻结版本。 | LangGraph · Python · Spring Boot |
-| [AI 旅行规划](https://github.com/W205614/langchain-trip-planner) | 把预算、偏好、预约与固定到离时间转成行程约束，串联地点查询、逐日规划和时间求解，支持保存与后续调整。 | LangGraph · Spring Boot · Vue 3 |
-| [AI-Order-Assistant](https://github.com/W205614/AI-Order-Assistant) | Agent 按口味和预算推荐菜品、准备跨店购物车。Java 后端复核价格和库存，由顾客确认后结算。 | Spring Boot · FastAPI · LangGraph |
-| [Causelume](https://github.com/W205614/Causelume) | 把告警、工单、AI 调查和复盘串起来。HolmesGPT 基于冻结的指标与日志提出推断，由值班负责人核对。 | Spring Boot · HolmesGPT · Prometheus / Loki |
-| [CareContinuo](https://github.com/W205614/CareContinuo) | 在合成数据环境中串联门诊预约和出院随访。Agent 提取带原文出处的随访事项，经医护审核后才派发。 | Spring Boot · FastAPI · PostgreSQL |
+- [**DeepResearch**](https://github.com/W205614/DeepResearch) · 研究报告工作台。检索网页和授权资料，将报告引用定位到原文片段，并保留检索局限供审核。 [研究案例](https://github.com/W205614/DeepResearch#两个研究示例)
+- [**Causelume**](https://github.com/W205614/Causelume) · 运维故障调查工作台。HolmesGPT 基于冻结的 Prometheus 指标和 Loki 日志提出推断，值班人员可对照证据复核。 [调查实拍](https://github.com/W205614/Causelume#控制台实景)
+- [**AI-Order-Assistant**](https://github.com/W205614/AI-Order-Assistant) · 校园多店点餐。Agent 按口味和预算推荐菜品、准备跨店购物车，Spring Boot 复核价格和库存，顾客确认后结算。
+- [**AI 旅行规划**](https://github.com/W205614/langchain-trip-planner) · 用 LangGraph 编排地点查询、逐日规划和时间求解，把预算、预约和固定到离时间纳入行程约束。
+
+## 🔭 Focus
+
+- **可溯源 RAG** · 保留原文出处和证据局限，方便逐条核查。
+- **Agent 编排与约束求解** · 把检索、工具调用和业务约束编入工作流。
+- **Java 业务集成** · 用 Spring Boot 管理权限、业务校验和状态，审核与交易确认由业务流程控制。
+- **可观测性与交付** · 保留可复核的指标、日志和工具结果，并以 Docker 镜像交付应用。
 
 ## 🌱 Open Source
 
-以下是我提交到三个上游项目的公开 PR，当前均为 Open。
-
-### Spring AI
-
-- [**#7565**](https://github.com/spring-projects/spring-ai/pull/7565) · 会话回放使用模型实际收到的 RAG 增强文本，并保留原始用户消息。
-- [**#7522**](https://github.com/spring-projects/spring-ai/pull/7522) · 让 Markdown 文档读取器保留缩进代码块，与围栏代码块走同一处理逻辑。
-- [**#7521**](https://github.com/spring-projects/spring-ai/pull/7521) · 增强空 Prompt 时补入用户消息，避免请求文本丢失。
-- [**#7520**](https://github.com/spring-projects/spring-ai/pull/7520) · 检索前去重等价的扩展查询，保留文本相同但上下文不同的查询。
-
-### HolmesGPT
-
-- [**#2812**](https://github.com/HolmesGPT/holmesgpt/pull/2812) · 跨会话缓存最近一次成功的 CLI 版本检查，并在后台刷新。
-- [**#2801**](https://github.com/HolmesGPT/holmesgpt/pull/2801) · 禁用健康检查时暂停仍在队列中的触发检查。
-- [**#2800**](https://github.com/HolmesGPT/holmesgpt/pull/2800) · 让工具结果中的图片遵守视觉功能开关。
-- [**#2799**](https://github.com/HolmesGPT/holmesgpt/pull/2799) · 将命中缓存的 Claude 图像计入上下文统计。
-- [**#2798**](https://github.com/HolmesGPT/holmesgpt/pull/2798) · 补清健康检查何时发出告警，以及执行错误如何报告。
-
-### Milvus Haystack
-
-- [**#83**](https://github.com/milvus-io/milvus-haystack/pull/83) · 给 BM25 混合检索补上可直接运行的 Milvus Lite 示例，无需 API 密钥。
-- [**#82**](https://github.com/milvus-io/milvus-haystack/pull/82) · 依据现有集合的向量维度生成占位向量，让纯文本写入适配自定义维度。
-- [**#81**](https://github.com/milvus-io/milvus-haystack/pull/81) · 重新打开集合时沿用索引距离度量，保持稠密检索的分数与排序。
+- [**Spring AI #7565**](https://github.com/spring-projects/spring-ai/pull/7565) · 让会话回放使用模型实际收到的 RAG 增强文本，同时保留原始用户消息。
+- [**HolmesGPT #2812**](https://github.com/HolmesGPT/holmesgpt/pull/2812) · 跨会话缓存最近一次成功的 CLI 版本检查，并在后台刷新。
+- [**Milvus Haystack #83**](https://github.com/milvus-io/milvus-haystack/pull/83) · 为 BM25 混合检索补上可直接运行的 Milvus Lite 示例，无需 API 密钥。
 
 [查看全部公开 PR](https://github.com/search?q=is%3Apr+author%3AW205614+is%3Apublic&type=pullrequests)
 
 ## 🛠 Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,spring,fastapi,vue,postgres,redis,docker,prometheus,grafana&amp;perline=10&amp;theme=dark" alt="Python、Java、Spring、FastAPI、Vue、PostgreSQL、Redis、Docker、Prometheus、Grafana">
-</p>
-
-**Agent** · LangGraph / 工具调用 / 可溯源 RAG
-
-**业务与运行** · Spring Boot / PostgreSQL / Docker / Prometheus / Grafana
+Java · Spring Boot · Python · LangGraph · FastAPI · PostgreSQL · Docker · Prometheus · Loki
 
 ## 🐍 Contributions
 
