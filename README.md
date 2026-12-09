@@ -25,15 +25,18 @@
       <img src="https://ghfind.com/api/card/mini/w205614?variant=radar&amp;theme=light&amp;lang=zh" width="64%" alt="GHFind 对 W205614 的 GitHub 活动六维评分">
     </picture>
   </a>
-  <img src="assets/agent-workflow.webp" width="29%" alt="蓝色山谷等高线上的 Agent 工作流插画">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/agent-workflow.webp">
+    <img src="assets/agent-workflow.svg" width="29%" alt="Agent 工作流动画，展示输入、检索与工具调用、审查和输出">
+  </picture>
 </p>
 
 ## 🧩 Featured Projects
 
-- [**DeepResearch**](https://github.com/W205614/DeepResearch) · 研究报告工作台。检索网页和授权资料，将报告引用定位到原文片段，并保留检索局限供审核。 [研究案例](https://github.com/W205614/DeepResearch#两个研究示例)
-- [**Causelume**](https://github.com/W205614/Causelume) · 运维故障调查工作台。HolmesGPT 基于冻结的 Prometheus 指标和 Loki 日志提出推断，值班人员可对照证据复核。 [调查实拍](https://github.com/W205614/Causelume#控制台实景)
-- [**AI-Order-Assistant**](https://github.com/W205614/AI-Order-Assistant) · 校园多店点餐。Agent 按口味和预算推荐菜品、准备跨店购物车，Spring Boot 复核价格和库存，顾客确认后结算。
-- [**AI 旅行规划**](https://github.com/W205614/langchain-trip-planner) · 用 LangGraph 编排地点查询、逐日规划和时间求解，把预算、预约和固定到离时间纳入行程约束。
+- [**DeepResearch**](https://github.com/W205614/DeepResearch) · 生成带原文引用的研究报告，支持人工核查。
+- [**Causelume**](https://github.com/W205614/Causelume) · 用指标和日志辅助故障调查，保留证据供复核。
+- [**AI-Order-Assistant**](https://github.com/W205614/AI-Order-Assistant) · Agent 按口味和预算推荐菜品，准备跨店购物车。
+- [**AI 旅行规划**](https://github.com/W205614/langchain-trip-planner) · 在预算、预约和到离时间约束下生成逐日行程。
 
 ## 🌱 Open Source
 
