@@ -38,8 +38,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,python,fastapi,postgres,docker,prometheus,grafana&amp;perline=8&amp;theme=dark">
-    <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,postgres,docker,prometheus,grafana&amp;perline=8&amp;theme=light" alt="Java、Spring Boot、Python、FastAPI、PostgreSQL、Docker、Prometheus、Grafana">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpython%2Cfastapi%2Cpostgres%2Cdocker%2Cprometheus%2Cgrafana&amp;perline=8&amp;theme=dark">
+    <img src="https://skillicons.dev/icons?i=java%2Cspring%2Cpython%2Cfastapi%2Cpostgres%2Cdocker%2Cprometheus%2Cgrafana&amp;perline=8&amp;theme=light" alt="Java、Spring Boot、Python、FastAPI、PostgreSQL、Docker、Prometheus、Grafana">
   </picture>
 </p>
 
