@@ -29,10 +29,10 @@
 
 | 项目 | 说明 | 技术栈 |
 | --- | --- | --- |
-| [DeepResearch](https://github.com/W205614/DeepResearch) | **研究 Agent** 按所选范围检索公开网页或授权资料，把报告结论关联到原文片段，并标出证据缺口。报告由另一位管理员审核后冻结发布。 | LangGraph · Spring Boot · Milvus |
-| [Causelume](https://github.com/W205614/Causelume) | 基于 HolmesGPT 的**运维调查 Agent** 调用只读工具分析冻结的 Prometheus 指标和 Loki 日志，给出可能原因并标明不确定性，供值班人员复核。 | Spring Boot · HolmesGPT |
-| [CareContinuo](https://github.com/W205614/CareContinuo) | **随访提取 Agent** 从授权的合成出院资料中提取明确写出的复诊安排和待跟进检查，逐条附上原文引用。医护核对内容与出处后派发。 | Spring Boot · FastAPI · Vue 3 |
-| [AI 旅行规划](https://github.com/W205614/langchain-trip-planner) | **行程规划 Agent** 调用高德 MCP 查候选地点，按偏好生成逐日草稿，再由时间求解器按预约与固定到离时间安排日程，标出需要调整的冲突。 | LangGraph · Spring Boot · Vue 3 |
+| [DeepResearch](https://github.com/W205614/DeepResearch) | 从提出研究问题到审核报告都在同一个工作台完成。Agent 按所选范围检索公开网页或授权资料，生成带原文引用的草稿并标出证据缺口。报告经人工审核后冻结发布。 | LangGraph · Spring Boot · Milvus |
+| [Causelume](https://github.com/W205614/Causelume) | 告警转为工单后，值班人员能在复盘时回看本次调查的现场证据。HolmesGPT 用只读工具分析冻结的 Prometheus 指标和 Loki 日志，给出可能原因并标明不确定性。 | Spring Boot · HolmesGPT |
+| [CareContinuo](https://github.com/W205614/CareContinuo) | 随访草稿可以逐条回查出院资料原文。配置模型后，Agent 从授权的合成资料中提取复诊安排和待跟进检查，附上出处，由医护核对后派发。 | Spring Boot · FastAPI · Vue 3 |
+| [AI 旅行规划](https://github.com/W205614/langchain-trip-planner) | 围绕已定的预约和到离时间，把想去的地点排进逐日行程。Agent 用高德 MCP 查候选地点并拟定方案，时间求解器校验时段并标出冲突。 | LangGraph · Spring Boot · Vue 3 |
 
 ## 🔭 Focus
 
