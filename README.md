@@ -2,10 +2,10 @@
 
 <img src="assets/profile-banner.webp" width="100%" alt="晨光下的雪山、松林与高山湖泊">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=2800&amp;pause=1200&amp;color=5C91E6&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=48&amp;lines=AI+Application+Development;Agent+Workflows+%2F+RAG+%2F+Java" alt="AI Application Development · Agent Workflows / RAG / Java">
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=2800&amp;pause=1200&amp;color=5C91E6&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=48&amp;lines=Evidence-backed+AI+Applications;Research+%2F+Investigate+%2F+Plan" alt="Evidence-backed AI Applications · Research / Investigate / Plan">
 
 <a href="#-featured-projects"><img src="https://img.shields.io/badge/Projects-245A81?style=flat-square&amp;logo=github&amp;logoColor=white" alt="跳转到代表项目"></a>
-<a href="#-open-source"><img src="https://img.shields.io/badge/Open_Source-326C64?style=flat-square&amp;logo=git&amp;logoColor=white" alt="跳转到开源贡献"></a>
+<a href="#-upstream-contributions"><img src="https://img.shields.io/badge/Upstream-326C64?style=flat-square&amp;logo=git&amp;logoColor=white" alt="跳转到上游贡献"></a>
 <a href="#-tech-stack"><img src="https://img.shields.io/badge/Tech_Stack-344968?style=flat-square" alt="跳转到技术栈"></a>
 
 </div>
@@ -13,9 +13,9 @@
 <h2 align="center">👨‍💻 About Me</h2>
 
 <p align="center">
-  🔭 我做<strong>可复核的 AI 应用</strong>，让研究报告可查原文，故障诊断可查证据，交易由用户确认。<br>
-  💡 用 <strong>Java</strong> 承接业务流程，由 <strong>Python Agent</strong> 处理检索与规划。<br>
-  🌱 向 <strong>Spring AI、HolmesGPT 和 Milvus Haystack</strong> 提交过开源 PR。
+  🔭 我做<strong>可复核的 AI 应用</strong>，让研究报告可查原文，故障调查可回看证据。<br>
+  💡 用 <strong>Java 和 Python</strong> 把模型输出接进可审核的业务流程。<br>
+  🌱 向 <strong>Spring AI、HolmesGPT 和 Milvus Haystack</strong> 提交上游修复。
 </p>
 
 <p align="center">
@@ -25,29 +25,26 @@
   <img src="assets/agent-flow-cream.svg" width="29%" alt="暖金与雾蓝流线在米白底上交汇的 Agent 编排动效">
 </p>
 
-## 🔭 Focus
-
-- **Agent 编排** · 用 LangGraph 串联独立的候选查询、模型规划和时间求解阶段。
-- **可溯源 RAG** · 按资料权限检索，引用定位到原文片段，证据不足时保留缺口。
-- **业务与模型分工** · Spring Boot 负责权限、报价和库存校验，Python Agent 负责检索、推荐与规划。
-- **故障取证** · 固定服务范围与取证时间窗，让 HolmesGPT 和值班人员核对同一份指标与日志快照。
-
 ## 🧩 Featured Projects
 
 | 项目 | 说明 | 技术栈 |
 | --- | --- | --- |
-| [DeepResearch](https://github.com/W205614/DeepResearch) | 检索网页与授权资料，生成带引用的报告草稿，审核后冻结发布。 | LangGraph · Spring Boot |
-| [Causelume](https://github.com/W205614/Causelume) | 基于冻结的指标和日志调查告警，保留模型推断供值班人员复核。 | HolmesGPT · Prometheus · Loki |
-| [AI 点餐助手](https://github.com/W205614/AI-Order-Assistant) | 按预算准备跨店购物车，后端校验价格和库存，顾客确认下单。 | Spring Boot · FastAPI · LangGraph |
-| [AI 旅行规划](https://github.com/W205614/langchain-trip-planner) | 查询候选地点，将预算、预约和固定到离时间纳入逐日行程求解。 | LangGraph · Spring Boot · Vue 3 |
+| [DeepResearch](https://github.com/W205614/DeepResearch) | 检索网页与授权资料，生成可回查原文的报告，审核后冻结发布。 | LangGraph · Spring Boot · Milvus |
+| [Causelume](https://github.com/W205614/Causelume) | 冻结 Prometheus 指标和 Loki 日志，让值班人员复核告警诊断。 | Spring Boot · HolmesGPT |
+| [CareContinuo](https://github.com/W205614/CareContinuo) | 从合成出院资料提取随访草稿，医护核对原文后派发。 | Spring Boot · FastAPI · Vue 3 |
+| [AI 旅行规划](https://github.com/W205614/langchain-trip-planner) | 用高德 MCP 查询地点，结合预算、预约和固定到离时间求解行程。 | LangGraph · Spring Boot · Vue 3 |
 
-## 🌱 Open Source
+## 🔭 Focus
 
-截至 2026-12-09，以下三个上游 PR 均为 Open。
+- **可溯源 RAG** · 按资料权限检索，把引用定位到原文片段，证据不足时标明缺口。
+- **Agent 与业务校验** · 用 LangGraph 编排行程规划，用 Java 校验权限和资料版本，报告与随访草稿由业务人员审核。
+- **故障取证** · 先限定服务和查询时间窗，再冻结指标与日志，让 Agent 和值班人员核对同一份快照。
 
-- [**Spring AI #7565**](https://github.com/spring-projects/spring-ai/pull/7565) · 让会话回放使用模型实际收到的 RAG 增强文本，同时保留原始用户消息。
-- [**HolmesGPT #2812**](https://github.com/HolmesGPT/holmesgpt/pull/2812) · 跨会话缓存最近一次成功的 CLI 版本检查，并在后台刷新。
-- [**Milvus Haystack #83**](https://github.com/milvus-io/milvus-haystack/pull/83) · 为 BM25 混合检索补上可直接运行的 Milvus Lite 示例，无需 API 密钥。
+## 🌱 Upstream Contributions
+
+- [**Spring AI #7565**](https://github.com/spring-projects/spring-ai/pull/7565)（Open）· 会话回放使用模型实际收到的 RAG 增强文本，同时保留原始用户消息。
+- [**HolmesGPT #2801**](https://github.com/HolmesGPT/holmesgpt/pull/2801)（Open）· 停用触发器时暂停排队中的健康检查，重新启用后继续执行已到期的检查。
+- [**Milvus Haystack #81**](https://github.com/milvus-io/milvus-haystack/pull/81)（Open）· 重新打开集合时按原索引距离度量检索，保持结果排序和相似度分数一致。
 
 [查看全部上游 PR](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AW205614+-user%3AW205614&type=pullrequests)
 
@@ -60,8 +57,8 @@
   </picture>
 </p>
 
-**Agent** · LangGraph、HolmesGPT、工具调用、可溯源 RAG　**AI Coding** · Codex<br>
-**交付与观测** · GitHub Actions CI、Docker / OCI 镜像、Prometheus 指标、Loki 日志、Grafana 仪表盘
+**Agent** · LangGraph、HolmesGPT、高德 MCP　**AI Coding** · Codex<br>
+**检索与观测** · Milvus 向量检索、Loki 日志
 
 ## 🐍 Contributions
 
