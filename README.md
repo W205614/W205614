@@ -13,8 +13,8 @@
 <h2 align="center">👨‍💻 About Me</h2>
 
 <p align="center">
-  🔭 我用 <strong>Java 和 Python</strong> 开发 AI 应用，关注 <strong>Agent 编排</strong>和<strong>可溯源 RAG</strong>。<br>
-  💡 做过研究报告和故障调查工作台，保留<strong>原文引用和取证记录</strong>供人工核对。<br>
+  🔭 我做<strong>可复核的 AI 应用</strong>，让研究报告可查原文，故障诊断可查证据，交易由用户确认。<br>
+  💡 用 <strong>Java</strong> 承接业务流程，由 <strong>Python Agent</strong> 处理检索与规划。<br>
   🌱 向 <strong>Spring AI、HolmesGPT 和 Milvus Haystack</strong> 提交过开源 PR。
 </p>
 
@@ -40,20 +40,24 @@
 
 ## 🧩 Featured Projects
 
-| 项目 | 说明 | 技术 |
-| --- | --- | --- |
-| [DeepResearch](https://github.com/W205614/DeepResearch) | 检索网页与授权资料，生成带引用的报告草稿，审核后冻结发布。 | LangGraph · Spring Boot |
-| [Causelume](https://github.com/W205614/Causelume) | 基于冻结的指标和日志调查告警，保留模型推断供值班人员复核。 | HolmesGPT · Prometheus · Loki |
-| [AI-Order-Assistant](https://github.com/W205614/AI-Order-Assistant) | 按预算准备跨店购物车，后端校验价格和库存，顾客确认下单。 | Spring Boot · FastAPI |
-| [AI 旅行规划](https://github.com/W205614/langchain-trip-planner) | 查询候选地点，将预算、预约和固定到离时间纳入逐日行程求解。 | LangGraph · Vue 3 |
+| 项目 | 说明 |
+| --- | --- |
+| [DeepResearch](https://github.com/W205614/DeepResearch)<br><sub>LangGraph · Spring Boot</sub> | 检索网页与授权资料，生成带引用的报告草稿，审核后冻结发布。 |
+| [Causelume](https://github.com/W205614/Causelume)<br><sub>HolmesGPT · Prometheus · Loki</sub> | 基于冻结的指标和日志调查告警，保留模型推断供值班人员复核。 |
+| [AI 点餐助手](https://github.com/W205614/AI-Order-Assistant)<br><sub>Spring Boot · FastAPI · LangGraph</sub> | 按预算准备跨店购物车，后端校验价格和库存，顾客确认下单。 |
+| [AI 旅行规划](https://github.com/W205614/langchain-trip-planner)<br><sub>LangGraph · Spring Boot · Vue 3</sub> | 查询候选地点，将预算、预约和固定到离时间纳入逐日行程求解。 |
+
+DeepResearch 与 Causelume 提供版本发布和 Docker 镜像启动说明。
 
 ## 🌱 Open Source
+
+截至 2026-12-09，以下三个上游 PR 均为 Open。
 
 - [**Spring AI #7565**](https://github.com/spring-projects/spring-ai/pull/7565) · 让会话回放使用模型实际收到的 RAG 增强文本，同时保留原始用户消息。
 - [**HolmesGPT #2812**](https://github.com/HolmesGPT/holmesgpt/pull/2812) · 跨会话缓存最近一次成功的 CLI 版本检查，并在后台刷新。
 - [**Milvus Haystack #83**](https://github.com/milvus-io/milvus-haystack/pull/83) · 为 BM25 混合检索补上可直接运行的 Milvus Lite 示例，无需 API 密钥。
 
-[查看全部公开 PR](https://github.com/search?q=is%3Apr+author%3AW205614+is%3Apublic&type=pullrequests)
+[查看全部上游 PR](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AW205614+-user%3AW205614&type=pullrequests)
 
 ## 🛠 Tech Stack
 
