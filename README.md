@@ -27,7 +27,7 @@
   </a>
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/agent-workflow.webp">
-    <img src="assets/agent-workflow.svg" width="29%" alt="蓝绿与金色光流沿曲线交汇和循环的 Agent 编排动效">
+    <img src="assets/agent-flow.svg" width="29%" alt="蓝绿与金色光流沿曲线交汇和循环的 Agent 编排动效">
   </picture>
 </p>
 
