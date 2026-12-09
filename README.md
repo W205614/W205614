@@ -27,16 +27,25 @@
   </a>
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/agent-workflow.webp">
-    <img src="assets/agent-workflow.svg" width="29%" alt="Agent 工作流动画，展示输入、检索与工具调用、审查和输出">
+    <img src="assets/agent-workflow.svg" width="29%" alt="蓝绿与金色光流沿曲线交汇和循环的 Agent 编排动效">
   </picture>
 </p>
 
+## 🔭 Focus
+
+- **Agent 编排** · 用 LangGraph 串联工具调用、约束求解和结果审查。
+- **可溯源 RAG** · 检索公开网页与授权资料，保留原文出处和证据局限。
+- **Java 业务集成** · 用 Spring Boot 管理权限和业务校验，把审核和交易确认纳入流程。
+- **可观测性** · 用 Prometheus 和 Loki 查询指标与日志，保留取证窗口和工具结果。
+
 ## 🧩 Featured Projects
 
-- [**DeepResearch**](https://github.com/W205614/DeepResearch) · 生成带原文引用的研究报告，支持人工核查。
-- [**Causelume**](https://github.com/W205614/Causelume) · 用指标和日志辅助故障调查，保留证据供复核。
-- [**AI-Order-Assistant**](https://github.com/W205614/AI-Order-Assistant) · Agent 按口味和预算推荐菜品，准备跨店购物车。
-- [**AI 旅行规划**](https://github.com/W205614/langchain-trip-planner) · 在预算、预约和到离时间约束下生成逐日行程。
+| 项目 | 说明 | 技术 |
+| --- | --- | --- |
+| [DeepResearch](https://github.com/W205614/DeepResearch) | 生成带原文引用的研究报告，支持人工核查。 | LangGraph · Spring Boot |
+| [Causelume](https://github.com/W205614/Causelume) | 用指标和日志辅助故障调查，保留证据供复核。 | HolmesGPT · Prometheus · Loki |
+| [AI-Order-Assistant](https://github.com/W205614/AI-Order-Assistant) | 按口味和预算推荐菜品，准备跨店购物车。 | Spring Boot · FastAPI |
+| [AI 旅行规划](https://github.com/W205614/langchain-trip-planner) | 按预算、预约和到离时间约束生成逐日行程。 | LangGraph · Vue 3 |
 
 ## 🌱 Open Source
 
