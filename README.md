@@ -22,10 +22,7 @@
   <a href="https://ghfind.com/u/w205614?ref=badge">
     <img src="https://ghfind.com/api/card/mini/w205614?variant=radar&amp;theme=light&amp;lang=zh" width="64%" alt="GHFind 对 W205614 的 GitHub 活动六维评分">
   </a>
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/agent-workflow.webp">
-    <img src="assets/agent-flow.svg" width="29%" alt="蓝绿与金色光流沿曲线交汇和循环的 Agent 编排动效">
-  </picture>
+  <img src="assets/agent-flow-cream.svg" width="29%" alt="暖金与雾蓝流线在米白底上交汇的 Agent 编排动效">
 </p>
 
 ## 🔭 Focus
