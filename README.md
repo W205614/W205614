@@ -33,19 +33,19 @@
 
 ## 🔭 Focus
 
-- **Agent 编排** · 用 LangGraph 串联工具调用、约束求解和结果审查。
-- **可溯源 RAG** · 检索公开网页与授权资料，保留原文出处和证据局限。
-- **Java 业务集成** · 用 Spring Boot 管理权限和业务校验，把审核和交易确认纳入流程。
-- **可观测性** · 用 Prometheus 和 Loki 查询指标与日志，保留取证窗口和工具结果。
+- **Agent 编排** · 用 LangGraph 串联独立的候选查询、模型规划和时间求解阶段。
+- **可溯源 RAG** · 按资料权限检索，引用定位到原文片段，证据不足时保留缺口。
+- **业务与模型分工** · Spring Boot 负责权限、报价和库存校验，Python Agent 负责检索、推荐与规划。
+- **故障取证** · 固定服务范围与取证时间窗，让 HolmesGPT 和值班人员核对同一份指标与日志快照。
 
 ## 🧩 Featured Projects
 
 | 项目 | 说明 | 技术 |
 | --- | --- | --- |
-| [DeepResearch](https://github.com/W205614/DeepResearch) | 生成带原文引用的研究报告，支持人工核查。 | LangGraph · Spring Boot |
-| [Causelume](https://github.com/W205614/Causelume) | 用指标和日志辅助故障调查，保留证据供复核。 | HolmesGPT · Prometheus · Loki |
-| [AI-Order-Assistant](https://github.com/W205614/AI-Order-Assistant) | 按口味和预算推荐菜品，准备跨店购物车。 | Spring Boot · FastAPI |
-| [AI 旅行规划](https://github.com/W205614/langchain-trip-planner) | 按预算、预约和到离时间约束生成逐日行程。 | LangGraph · Vue 3 |
+| [DeepResearch](https://github.com/W205614/DeepResearch) | 检索网页与授权资料，生成带引用的报告草稿，审核后冻结发布。 | LangGraph · Spring Boot |
+| [Causelume](https://github.com/W205614/Causelume) | 基于冻结的指标和日志调查告警，保留模型推断供值班人员复核。 | HolmesGPT · Prometheus · Loki |
+| [AI-Order-Assistant](https://github.com/W205614/AI-Order-Assistant) | 按预算准备跨店购物车，后端校验价格和库存，顾客确认下单。 | Spring Boot · FastAPI |
+| [AI 旅行规划](https://github.com/W205614/langchain-trip-planner) | 查询候选地点，将预算、预约和固定到离时间纳入逐日行程求解。 | LangGraph · Vue 3 |
 
 ## 🌱 Open Source
 
