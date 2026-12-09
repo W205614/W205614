@@ -58,13 +58,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpython%2Cfastapi%2Cpostgres%2Cdocker%2Cprometheus%2Cgrafana&amp;perline=8&amp;theme=dark">
-    <img src="https://skillicons.dev/icons?i=java%2Cspring%2Cpython%2Cfastapi%2Cpostgres%2Cdocker%2Cprometheus%2Cgrafana&amp;perline=8&amp;theme=light" alt="Java、Spring Boot、Python、FastAPI、PostgreSQL、Docker、Prometheus、Grafana">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpython%2Cfastapi%2Cvue%2Cmysql%2Cpostgres%2Credis%2Cdocker%2Cgithubactions%2Cprometheus%2Cgrafana&amp;perline=12&amp;theme=dark">
+    <img src="https://skillicons.dev/icons?i=java%2Cspring%2Cpython%2Cfastapi%2Cvue%2Cmysql%2Cpostgres%2Credis%2Cdocker%2Cgithubactions%2Cprometheus%2Cgrafana&amp;perline=12&amp;theme=light" alt="Java、Spring Boot、Python、FastAPI、Vue 3、MySQL、PostgreSQL、Redis、Docker、GitHub Actions、Prometheus、Grafana">
   </picture>
 </p>
 
-**Agent** · LangGraph、工具调用、可溯源 RAG<br>
-**交付与观测** · Docker / OCI 镜像、Prometheus、Loki、Grafana
+**Agent** · LangGraph、HolmesGPT、工具调用、可溯源 RAG<br>
+**AI Coding** · Codex<br>
+**交付与观测** · GitHub Actions CI、Docker / OCI 镜像、Prometheus 指标、Loki 日志、Grafana 仪表盘
 
 ## 🐍 Contributions
 
