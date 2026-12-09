@@ -63,8 +63,7 @@
   </picture>
 </p>
 
-**Agent** · LangGraph、HolmesGPT、工具调用、可溯源 RAG<br>
-**AI Coding** · Codex<br>
+**Agent** · LangGraph、HolmesGPT、工具调用、可溯源 RAG　**AI Coding** · Codex<br>
 **交付与观测** · GitHub Actions CI、Docker / OCI 镜像、Prometheus 指标、Loki 日志、Grafana 仪表盘
 
 ## 🐍 Contributions
