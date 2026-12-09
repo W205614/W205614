@@ -4,13 +4,29 @@
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=2800&amp;pause=1200&amp;color=5C91E6&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=48&amp;lines=AI+Application+Development;Agent+Workflows+%2F+RAG+%2F+Java" alt="AI Application Development · Agent Workflows / RAG / Java">
 
-用 Java 和 Python 开发 AI 应用，把 Agent 编排和可溯源 RAG 接进研究、故障调查与交易流程。
-
 <a href="#-featured-projects"><img src="https://img.shields.io/badge/Projects-245A81?style=flat-square&amp;logo=github&amp;logoColor=white" alt="跳转到代表项目"></a>
 <a href="#-open-source"><img src="https://img.shields.io/badge/Open_Source-326C64?style=flat-square&amp;logo=git&amp;logoColor=white" alt="跳转到开源贡献"></a>
 <a href="#-tech-stack"><img src="https://img.shields.io/badge/Tech_Stack-344968?style=flat-square" alt="跳转到技术栈"></a>
 
 </div>
+
+<h2 align="center">👨‍💻 About Me</h2>
+
+<p align="center">
+  🔭 我用 <strong>Java 和 Python</strong> 开发 AI 应用，关注 <strong>Agent 编排</strong>和<strong>可溯源 RAG</strong>。<br>
+  💡 做过研究报告和故障调查工作台，保留<strong>原文引用和取证记录</strong>供人工核对。<br>
+  🌱 向 <strong>Spring AI、HolmesGPT 和 Milvus Haystack</strong> 提交过开源 PR。
+</p>
+
+<p align="center">
+  <a href="https://ghfind.com/u/w205614?ref=badge">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/w205614?variant=radar&amp;theme=dark&amp;lang=zh">
+      <img src="https://ghfind.com/api/card/mini/w205614?variant=radar&amp;theme=light&amp;lang=zh" width="64%" alt="GHFind 对 W205614 的 GitHub 活动六维评分">
+    </picture>
+  </a>
+  <img src="assets/agent-workflow.webp" width="29%" alt="蓝色山谷等高线上的 Agent 工作流插画">
+</p>
 
 ## 🧩 Featured Projects
 
@@ -39,16 +55,7 @@
 **Agent** · LangGraph、工具调用、可溯源 RAG<br>
 **交付与观测** · Docker / OCI 镜像、Prometheus、Loki、Grafana
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <a href="https://ghfind.com/u/w205614?ref=badge">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/w205614?variant=radar&amp;theme=dark&amp;lang=zh">
-      <img src="https://ghfind.com/api/card/mini/w205614?variant=radar&amp;theme=light&amp;lang=zh" width="440" alt="GHFind 对 W205614 的 GitHub 活动六维评分">
-    </picture>
-  </a>
-</p>
+## 🐍 Contributions
 
 <p align="center">
   <picture>
