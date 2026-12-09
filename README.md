@@ -40,14 +40,12 @@
 
 ## 🧩 Featured Projects
 
-| 项目 | 说明 |
-| --- | --- |
-| [DeepResearch](https://github.com/W205614/DeepResearch)<br><sub>LangGraph · Spring Boot</sub> | 检索网页与授权资料，生成带引用的报告草稿，审核后冻结发布。 |
-| [Causelume](https://github.com/W205614/Causelume)<br><sub>HolmesGPT · Prometheus · Loki</sub> | 基于冻结的指标和日志调查告警，保留模型推断供值班人员复核。 |
-| [AI 点餐助手](https://github.com/W205614/AI-Order-Assistant)<br><sub>Spring Boot · FastAPI · LangGraph</sub> | 按预算准备跨店购物车，后端校验价格和库存，顾客确认下单。 |
-| [AI 旅行规划](https://github.com/W205614/langchain-trip-planner)<br><sub>LangGraph · Spring Boot · Vue 3</sub> | 查询候选地点，将预算、预约和固定到离时间纳入逐日行程求解。 |
-
-DeepResearch 与 Causelume 提供版本发布和 Docker 镜像启动说明。
+| 项目 | 说明 | 技术栈 |
+| --- | --- | --- |
+| [DeepResearch](https://github.com/W205614/DeepResearch) | 检索网页与授权资料，生成带引用的报告草稿，审核后冻结发布。 | LangGraph · Spring Boot |
+| [Causelume](https://github.com/W205614/Causelume) | 基于冻结的指标和日志调查告警，保留模型推断供值班人员复核。 | HolmesGPT · Prometheus · Loki |
+| [AI 点餐助手](https://github.com/W205614/AI-Order-Assistant) | 按预算准备跨店购物车，后端校验价格和库存，顾客确认下单。 | Spring Boot · FastAPI · LangGraph |
+| [AI 旅行规划](https://github.com/W205614/langchain-trip-planner) | 查询候选地点，将预算、预约和固定到离时间纳入逐日行程求解。 | LangGraph · Spring Boot · Vue 3 |
 
 ## 🌱 Open Source
 
