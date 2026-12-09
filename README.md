@@ -20,10 +20,7 @@
 
 <p align="center">
   <a href="https://ghfind.com/u/w205614?ref=badge">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/w205614?variant=radar&amp;theme=dark&amp;lang=zh">
-      <img src="https://ghfind.com/api/card/mini/w205614?variant=radar&amp;theme=light&amp;lang=zh" width="64%" alt="GHFind 对 W205614 的 GitHub 活动六维评分">
-    </picture>
+    <img src="https://ghfind.com/api/card/mini/w205614?variant=radar&amp;theme=light&amp;lang=zh" width="64%" alt="GHFind 对 W205614 的 GitHub 活动六维评分">
   </a>
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/agent-workflow.webp">
