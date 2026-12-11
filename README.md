@@ -29,20 +29,23 @@
 
 | 项目 | 说明 | 技术栈 |
 | --- | --- | --- |
-| [DeepResearch](https://github.com/W205614/DeepResearch) | 提交研究问题后，Agent 按选定范围检索网页或授权资料，起草带原文引用的报告。草稿会标出证据缺口，经人工审核后冻结发布。 | LangGraph · Spring Boot · Milvus |
-| [Causelume](https://github.com/W205614/Causelume) | 发起告警调查时，系统先冻结当次的 Prometheus 指标和 Loki 日志，供 HolmesGPT 通过只读工具分析。值班人员复盘时可对照这份证据核查推断。 | Spring Boot · HolmesGPT |
-| [CareContinuo](https://github.com/W205614/CareContinuo) | 起草出院随访时，医护可用模型从授权的合成资料中提取复诊安排和待跟进检查，逐项核对引用的原文，再确认派发。 | Spring Boot · FastAPI · Vue 3 |
-| [AI 旅行规划](https://github.com/W205614/langchain-trip-planner) | 填好预约和固定到离时间后，系统用高德 MCP 查候选地点，模型按偏好拟出逐日方案，时间求解器再安排时段并标出冲突。 | LangGraph · Spring Boot · Vue 3 |
+| [DeepResearch](https://github.com/W205614/DeepResearch) | Agent 检索公开网页或授权资料，起草带原文引用的报告。读者可定位 PDF 引用、定向补查证据缺口，报告经人工审核后冻结发布。 | LangGraph · Spring Boot · Milvus |
+| [Causelume](https://github.com/W205614/Causelume) | 告警调查先冻结 Prometheus 指标和 Loki 日志，供 HolmesGPT 只读分析。值班人员可以回查推断依据，也可回放同一份证据对照不同模型。 | Spring Boot · HolmesGPT · Prometheus · Loki |
+| [CareContinuo](https://github.com/W205614/CareContinuo) | 模型从授权的合成出院资料提取复诊和待跟进检查。系统核验日期出处，遇到资料冲突时阻断派发，随访安排由医护复核后确认。 | Spring Boot · FastAPI · Vue 3 |
+| [AI 旅行规划](https://github.com/W205614/langchain-trip-planner) | 用高德 MCP 查候选地点，模型按偏好拟好草案，求解器按预约和固定到离时间排程。支持局部改排，也可用上传的旅行资料做带引用的攻略问答。 | LangGraph · Spring Boot · Vue 3 |
+| [ManuLattice](https://github.com/W205614/ManuLattice) | 多工厂协作和批次追溯平台。质量岗可从隔离批次发起调查，计划岗可从订单行查看交期风险，调查助手从授权的业务记录取证并标明出处。 | Spring Boot · FastAPI · PostgreSQL · Vue 3 |
 
 ## 🔭 Focus
 
 - **可溯源 RAG** · 按资料权限检索，把引用定位到原文片段，证据不足时标明缺口。
 - **Agent 与业务校验** · 用 LangGraph 编排行程规划，用 Java 校验权限和资料版本，报告与随访草稿由业务人员审核。
 - **故障取证** · 先限定服务和查询时间窗，再冻结指标与日志，让 Agent 和值班人员核对同一份快照。
+- **Agent 评测** · 在固定的合成业务用例上对照模型，逐案核对任务结果和证据，并记录用量、耗时与费用估算。
 
 ## 🌱 Upstream Contributions
 
 - [**Spring AI #7565**](https://github.com/spring-projects/spring-ai/pull/7565)（Open）· 会话回放使用模型实际收到的 RAG 增强文本，同时保留原始用户消息。
+- [**Spring AI #7520**](https://github.com/spring-projects/spring-ai/pull/7520)（Open）· 扩展查询在检索前去重，相同文本但上下文不同的查询仍分别检索。
 - [**HolmesGPT #2801**](https://github.com/HolmesGPT/holmesgpt/pull/2801)（Open）· 停用触发器时暂停排队中的健康检查，重新启用后继续执行已到期的检查。
 - [**Milvus Haystack #81**](https://github.com/milvus-io/milvus-haystack/pull/81)（Open）· 重新打开集合时按原索引距离度量检索，保持结果排序和相似度分数一致。
 
