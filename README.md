@@ -29,18 +29,19 @@
 
 | 项目 | 说明 | 技术栈 |
 | --- | --- | --- |
-| [DeepResearch](https://github.com/W205614/DeepResearch) | Agent 检索公开网页或授权资料，起草带原文引用的报告。读者可定位 PDF 引用、定向补查证据缺口，报告经人工审核后冻结发布。 | LangGraph · Spring Boot · Milvus |
-| [Causelume](https://github.com/W205614/Causelume) | 告警调查先冻结 Prometheus 指标和 Loki 日志，供 HolmesGPT 只读分析。值班人员可以回查推断依据，也可回放同一份证据对照不同模型。 | Spring Boot · HolmesGPT · Prometheus · Loki |
-| [CareContinuo](https://github.com/W205614/CareContinuo) | 模型从授权的合成出院资料提取复诊和待跟进检查。系统核验日期出处，遇到资料冲突时阻断派发，随访安排由医护复核后确认。 | Spring Boot · FastAPI · Vue 3 |
-| [AI 旅行规划](https://github.com/W205614/langchain-trip-planner) | 用高德 MCP 查候选地点，模型按偏好拟好草案，求解器按预约和固定到离时间排程。支持局部改排，也可用上传的旅行资料做带引用的攻略问答。 | LangGraph · Spring Boot · Vue 3 |
-| [ManuLattice](https://github.com/W205614/ManuLattice) | 多工厂协作和批次追溯平台。质量岗可从隔离批次发起调查，计划岗可从订单行查看交期风险，调查助手从授权的业务记录取证并标明出处。 | Spring Boot · FastAPI · PostgreSQL · Vue 3 |
+| [DeepResearch](https://github.com/W205614/DeepResearch) | Agent 检索公开网页或授权资料，起草带引用的研究报告。读者可回查原文、定向补查未回答的问题，审核通过后冻结正文、证据与发布范围。 | LangGraph · Spring Boot · Milvus |
+| [Causelume](https://github.com/W205614/Causelume) | 冻结 Prometheus 指标和 Loki 日志，供 HolmesGPT 只读分析。值班人员核查推断依据并验证恢复，评测时可回放固定证据对比模型。 | Spring Boot · HolmesGPT · Prometheus · Loki |
+| [CareContinuo](https://github.com/W205614/CareContinuo) | Agent 从授权的合成出院资料提取随访事项。医护逐条对照候选结果、草稿和原文，未核实的资料冲突会阻断派发。 | Spring Boot · FastAPI · Vue 3 |
+| [AI 旅行规划](https://github.com/W205614/langchain-trip-planner) | 通过高德 MCP 查询候选地点，模型按偏好拟定草案，求解器按预约和到离时间排程。支持自然语言局部改排与带引用的攻略问答。 | LangGraph · Spring Boot · Vue 3 |
+| [ManuLattice](https://github.com/W205614/ManuLattice) | 从客户订单追踪备料、生产和分批交付。调查助手依据授权业务记录分析缺料、交期风险和质量异常，可沿批次关系回查证据。 | Spring Boot · FastAPI · PostgreSQL · Vue 3 |
+| [ShopMate-AI](https://github.com/W205614/ShopMate-AI) | Agent 按预算、配送地区和多仓库存筛选商品，通过混合检索引用商家政策。加购、取消待付款订单和申请售后均需顾客确认。 | TypeScript · Express · SQLite · Vue 3 |
 
 ## 🔭 Focus
 
-- **可溯源 RAG** · 按资料权限检索，把引用定位到原文片段，证据不足时标明缺口。
-- **Agent 与业务校验** · 用 LangGraph 编排行程规划，用 Java 校验权限和资料版本，报告与随访草稿由业务人员审核。
-- **故障取证** · 先限定服务和查询时间窗，再冻结指标与日志，让 Agent 和值班人员核对同一份快照。
-- **Agent 评测** · 在固定的合成业务用例上对照模型，逐案核对任务结果和证据，并记录用量、耗时与费用估算。
+- **可溯源 RAG** · 按资料权限检索，结合关键词与向量召回，将引用定位到原文，证据不足时标明缺口。
+- **Agent 编排与工具调用** · 用 LangGraph 编排研究和规划任务，通过 MCP 或业务接口获取数据，由后端校验权限、价格与库存。
+- **人工审核与操作确认** · 医护核对随访原文，管理员审核研究报告，顾客确认交易操作，关键业务状态在执行时重新校验。
+- **Agent 评测** · 在固定业务用例上比较模型与检索策略，逐案核对任务结果、引用依据、工具调用、耗时和费用。
 
 ## 🌱 Upstream Contributions
 
@@ -61,7 +62,7 @@
 </p>
 
 **Agent** · LangGraph、HolmesGPT、高德 MCP　**AI Coding** · Codex<br>
-**检索与观测** · Milvus 向量检索、Loki 日志
+**检索与观测** · Milvus、Chroma、SQLite FTS5、RRF、Prometheus、Loki
 
 ## 🐍 Contributions
 
