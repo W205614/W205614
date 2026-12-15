@@ -18,13 +18,6 @@
   🌱 向 <strong>Spring AI、HolmesGPT 和 Milvus Haystack</strong> 提交上游修复。
 </p>
 
-<p align="center">
-  <a href="https://ghfind.com/u/w205614?ref=badge">
-    <img src="https://ghfind.com/api/card/mini/w205614?variant=radar&amp;theme=light&amp;lang=zh" width="64%" alt="GHFind 对 W205614 的 GitHub 活动六维评分">
-  </a>
-  <img src="assets/agent-flow-cream.svg" width="29%" alt="暖金与雾蓝流线在米白底上交汇的 Agent 编排动效">
-</p>
-
 ## 🧩 Featured Projects
 
 | 项目 | 说明 | 技术栈 |
