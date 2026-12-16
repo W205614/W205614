@@ -44,9 +44,9 @@
 | [Haystack Core Integrations](https://github.com/deepset-ai/haystack-core-integrations) | 修复 Dragonfly 下向量检索评分丢失的问题，并补充回归测试。 | [#4470](https://github.com/deepset-ai/haystack-core-integrations/pull/4470) | 🟣 Merged |
 | Spring AI | 会话回放使用模型实际收到的 RAG 增强文本，同时保留原始用户消息。 | [#7565](https://github.com/spring-projects/spring-ai/pull/7565) | 🟢 Open |
 | Spring AI | 检索前对扩展查询去重，文本相同但上下文不同的查询仍分别检索。 | [#7520](https://github.com/spring-projects/spring-ai/pull/7520) | 🟢 Open |
-| HolmesGPT | 停用触发器时暂停排队中的健康检查，重新启用后继续执行已到期的检查。 | [#2801](https://github.com/HolmesGPT/holmesgpt/pull/2801) | 🟢 Open |
-| Spring AI Alibaba | 为版本化检查点存储补上并发控制，避免同一会话的两次执行互相覆盖对话记录。 | [#5208](https://github.com/alibaba/spring-ai-alibaba/pull/5208) | 🟢 Open |
-| RAGFlow | 在检索调试结果中列出被相似度阈值过滤的候选数量和高分样例，帮助排查空结果。 | [#23692](https://github.com/infiniflow/ragflow/pull/23692) | 🟢 Open |
+| HolmesGPT | 停用触发器时暂停排队的健康检查，重新启用后补跑到期项。 | [#2801](https://github.com/HolmesGPT/holmesgpt/pull/2801) | 🟢 Open |
+| Spring AI Alibaba | 为版本化检查点增加并发控制，避免同一会话的记录被覆盖。 | [#5208](https://github.com/alibaba/spring-ai-alibaba/pull/5208) | 🟢 Open |
+| RAGFlow | 展示被相似度阈值过滤的候选数和高分样例，排查空结果。 | [#23692](https://github.com/infiniflow/ragflow/pull/23692) | 🟢 Open |
 
 [查看全部上游 PR](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AW205614+-user%3AW205614&type=pullrequests)
 
