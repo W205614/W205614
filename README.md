@@ -15,7 +15,7 @@
 <p align="center">
   🔭 我做<strong>可复核的 AI 应用</strong>，让研究报告可查原文，故障调查可回看证据。<br>
   💡 用 <strong>Java 和 Python</strong> 把模型输出接进可审核的业务流程。<br>
-  🌱 <strong>Haystack Core Integrations</strong> 开源贡献者，参与 Spring AI、HolmesGPT 和 Milvus Haystack 的上游修复。
+  🌱 <strong>Haystack Core Integrations</strong> 开源贡献者，参与 Spring AI、HolmesGPT、Spring AI Alibaba 和 RAGFlow 的上游贡献。
 </p>
 
 ## 🧩 Featured Projects
@@ -45,7 +45,8 @@
 | Spring AI | 会话回放使用模型实际收到的 RAG 增强文本，同时保留原始用户消息。 | [#7565](https://github.com/spring-projects/spring-ai/pull/7565) | 🟢 Open |
 | Spring AI | 检索前对扩展查询去重，文本相同但上下文不同的查询仍分别检索。 | [#7520](https://github.com/spring-projects/spring-ai/pull/7520) | 🟢 Open |
 | HolmesGPT | 停用触发器时暂停排队中的健康检查，重新启用后继续执行已到期的检查。 | [#2801](https://github.com/HolmesGPT/holmesgpt/pull/2801) | 🟢 Open |
-| Milvus Haystack | 重新打开集合时沿用原索引的距离度量，保持检索排序和相似度分数一致。 | [#81](https://github.com/milvus-io/milvus-haystack/pull/81) | 🟢 Open |
+| Spring AI Alibaba | 为版本化检查点存储补上并发控制，避免同一会话的两次执行互相覆盖对话记录。 | [#5208](https://github.com/alibaba/spring-ai-alibaba/pull/5208) | 🟢 Open |
+| RAGFlow | 在检索调试结果中列出被相似度阈值过滤的候选数量和高分样例，帮助排查空结果。 | [#23692](https://github.com/infiniflow/ragflow/pull/23692) | 🟢 Open |
 
 [查看全部上游 PR](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AW205614+-user%3AW205614&type=pullrequests)
 
