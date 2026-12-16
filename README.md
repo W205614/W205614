@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=2800&amp;pause=1200&amp;color=5C91E6&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=48&amp;lines=Evidence-backed+AI+Applications;Research+%2F+Investigate+%2F+Plan" alt="Evidence-backed AI Applications · Research / Investigate / Plan">
 
 <a href="#user-content--featured-projects"><img src="https://img.shields.io/badge/Projects-245A81?style=flat-square&amp;logo=github&amp;logoColor=white" alt="跳转到代表项目"></a>
-<a href="#user-content--upstream-contributions"><img src="https://img.shields.io/badge/Upstream-326C64?style=flat-square&amp;logo=git&amp;logoColor=white" alt="跳转到上游贡献"></a>
+<a href="#user-content--open-source-contributions"><img src="https://img.shields.io/badge/Open_Source-326C64?style=flat-square&amp;logo=git&amp;logoColor=white" alt="跳转到开源贡献"></a>
 <a href="#user-content--tech-stack"><img src="https://img.shields.io/badge/Tech_Stack-344968?style=flat-square&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMjIgNWE2LjMgNi4zIDAgMCAxLTguNiA4LjZsLTggOGEyLjUgMi41IDAgMCAxLTMuNS0zLjVsOC04QTYuMyA2LjMgMCAwIDEgMTguNSAxbC00LjIgNC4yIDMuNSAzLjV6Ii8%2BPC9zdmc%2B" alt="跳转到技术栈"></a>
 
 </div>
@@ -15,7 +15,7 @@
 <p align="center">
   🔭 我做<strong>可复核的 AI 应用</strong>，让研究报告可查原文，故障调查可回看证据。<br>
   💡 用 <strong>Java 和 Python</strong> 把模型输出接进可审核的业务流程。<br>
-  🌱 向 <strong>Spring AI、HolmesGPT 和 Milvus Haystack</strong> 提交上游修复。
+  🌱 <strong>Haystack Core Integrations</strong> 开源贡献者，参与 Spring AI、HolmesGPT 和 Milvus Haystack 的上游修复。
 </p>
 
 ## 🧩 Featured Projects
@@ -36,12 +36,15 @@
 - **人工审核与操作确认** · 医护核对随访原文，管理员审核研究报告，顾客确认交易操作，关键业务状态在执行时重新校验。
 - **Agent 评测** · 在固定业务用例上比较模型与检索策略，逐案核对任务结果、引用依据、工具调用、耗时和费用。
 
-## 🌱 Upstream Contributions
+## 🌱 Open Source Contributions
 
-- [**Spring AI #7565**](https://github.com/spring-projects/spring-ai/pull/7565)（Open）· 会话回放使用模型实际收到的 RAG 增强文本，同时保留原始用户消息。
-- [**Spring AI #7520**](https://github.com/spring-projects/spring-ai/pull/7520)（Open）· 扩展查询在检索前去重，相同文本但上下文不同的查询仍分别检索。
-- [**HolmesGPT #2801**](https://github.com/HolmesGPT/holmesgpt/pull/2801)（Open）· 停用触发器时暂停排队中的健康检查，重新启用后继续执行已到期的检查。
-- [**Milvus Haystack #81**](https://github.com/milvus-io/milvus-haystack/pull/81)（Open）· 重新打开集合时按原索引距离度量检索，保持结果排序和相似度分数一致。
+| 开源项目 | 贡献内容 | PR | 状态 |
+| --- | --- | --- | --- |
+| [Haystack Core Integrations](https://github.com/deepset-ai/haystack-core-integrations) | 修复 Dragonfly 下向量检索评分丢失的问题，并补充回归测试。 | [#4470](https://github.com/deepset-ai/haystack-core-integrations/pull/4470) | 🟣 Merged |
+| Spring AI | 会话回放使用模型实际收到的 RAG 增强文本，同时保留原始用户消息。 | [#7565](https://github.com/spring-projects/spring-ai/pull/7565) | 🟢 Open |
+| Spring AI | 检索前对扩展查询去重，文本相同但上下文不同的查询仍分别检索。 | [#7520](https://github.com/spring-projects/spring-ai/pull/7520) | 🟢 Open |
+| HolmesGPT | 停用触发器时暂停排队中的健康检查，重新启用后继续执行已到期的检查。 | [#2801](https://github.com/HolmesGPT/holmesgpt/pull/2801) | 🟢 Open |
+| Milvus Haystack | 重新打开集合时沿用原索引的距离度量，保持检索排序和相似度分数一致。 | [#81](https://github.com/milvus-io/milvus-haystack/pull/81) | 🟢 Open |
 
 [查看全部上游 PR](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AW205614+-user%3AW205614&type=pullrequests)
 
