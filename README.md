@@ -15,7 +15,7 @@
 <p align="center">
   🔭 我做<strong>可复核的 AI 应用</strong>，让研究报告可查原文，故障调查可回看证据。<br>
   💡 用 <strong>Java 和 Python</strong> 把模型输出接进可审核的业务流程。<br>
-  🌱 <strong>Haystack Core Integrations</strong> 开源贡献者，参与 Spring AI、HolmesGPT、Spring AI Alibaba 和 RAGFlow 的上游贡献。
+  🌱 <strong>Spring AI Alibaba</strong>、<strong>RAGFlow</strong> 和 <strong>Haystack Core Integrations</strong> 开源贡献者。
 </p>
 
 ## 🧩 Featured Projects
@@ -41,12 +41,13 @@
 
 | 开源项目 | 贡献内容 | PR | 状态 |
 | --- | --- | --- | --- |
-| [Haystack Core Integrations](https://github.com/deepset-ai/haystack-core-integrations) | 修复 Dragonfly 下向量检索评分丢失的问题，并补充回归测试。 | [#4470](https://github.com/deepset-ai/haystack-core-integrations/pull/4470) | 🟣 Merged |
-| Spring AI | 会话回放使用模型实际收到的 RAG 增强文本，同时保留原始用户消息。 | [#7565](https://github.com/spring-projects/spring-ai/pull/7565) | 🟢 Open |
-| Spring AI | 检索前对扩展查询去重，文本相同但上下文不同的查询仍分别检索。 | [#7520](https://github.com/spring-projects/spring-ai/pull/7520) | 🟢 Open |
-| HolmesGPT | 停用触发器时暂停排队的健康检查，重新启用后补跑到期项。 | [#2801](https://github.com/HolmesGPT/holmesgpt/pull/2801) | 🟢 Open |
-| Spring AI Alibaba | 为版本化检查点增加并发控制，避免同一会话的记录被覆盖。 | [#5208](https://github.com/alibaba/spring-ai-alibaba/pull/5208) | 🟢 Open |
-| RAGFlow | 展示被相似度阈值过滤的候选数和高分样例，排查空结果。 | [#23692](https://github.com/infiniflow/ragflow/pull/23692) | 🟢 Open |
+| [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) | 修复结构化输出重试绕过模型调用上限的问题，验证同步和流式调用。 | [#5210](https://github.com/alibaba/spring-ai-alibaba/pull/5210) | 🟣 Merged |
+| [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) | 为版本化检查点增加并发控制，避免同一会话的记录被覆盖。 | [#5208](https://github.com/alibaba/spring-ai-alibaba/pull/5208) | 🟣 Merged |
+| [RAGFlow](https://github.com/infiniflow/ragflow) | 让并行消息共享一次 Agent 执行，各自输出完整内容。 | [#23717](https://github.com/infiniflow/ragflow/pull/23717) | 🟣 Merged |
+| [Haystack Core Integra<wbr>tions](https://github.com/deepset-ai/haystack-core-integrations) | 修复 Dragon<wbr>fly 向量检索评分丢失问题，并在 Valkey 上回归验证。 | [#4470](https://github.com/deepset-ai/haystack-core-integrations/pull/4470) | 🟣 Merged |
+| [Haystack](https://github.com/deepset-ai/haystack) | 保留滑动窗口压缩前的重试次数，防止结构化输出重试超限。 | [#14289](https://github.com/deepset-ai/haystack/pull/14289) | 🟢 Open |
+| [RAGFlow](https://github.com/infiniflow/ragflow) | 展示被相似度阈值过滤的候选数和高分样例，排查空结果。 | [#23692](https://github.com/infiniflow/ragflow/pull/23692) | 🟢 Open |
+| [Haystack Core Integra<wbr>tions](https://github.com/deepset-ai/haystack-core-integrations) | 修复 FAISS 按条件更新时误改其他文档元数据的问题。 | [#4487](https://github.com/deepset-ai/haystack-core-integrations/pull/4487) | 🟢 Open |
 
 [查看全部上游 PR](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AW205614+-user%3AW205614&type=pullrequests)
 
