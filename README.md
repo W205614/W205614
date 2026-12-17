@@ -22,12 +22,12 @@
 
 | 项目 | 说明 | 技术栈 |
 | --- | --- | --- |
-| [DeepResearch](https://github.com/W205614/DeepResearch) | Agent 检索公开网页或授权资料，起草带引用的研究报告。读者可回查原文、定向补查未回答的问题，审核通过后冻结正文、证据与发布范围。 | LangGraph · Spring Boot · Milvus |
-| [AI 旅行规划](https://github.com/W205614/langchain-trip-planner) | 通过高德 MCP 查询候选地点，模型按偏好拟定草案，求解器按预约和到离时间排程。支持自然语言局部改排与带引用的攻略问答。 | LangGraph · Spring Boot · Vue 3 |
-| [TillWeave](https://github.com/W205614/TillWeave) | 总部对比同店净销售，单列数据不全的门店。只读 Agent 按权限核对交易、商品和库存证据，店长接手异常并跟踪处理效果。 | Spring Boot · Python · PostgreSQL · Vue 3 |
-| [Causelume](https://github.com/W205614/Causelume) | 冻结 Prometheus 指标和 Loki 日志，供 HolmesGPT 只读分析。值班人员核查推断依据并验证恢复，评测时可回放固定证据对比模型。 | Spring Boot · HolmesGPT · Prometheus · Loki |
-| [ManuLattice](https://github.com/W205614/ManuLattice) | 从客户订单追踪备料、生产和分批交付。调查助手依据授权业务记录分析缺料、交期风险和质量异常，可沿批次关系回查证据。 | Spring Boot · FastAPI · PostgreSQL · Vue 3 |
-| [ShopMate-AI](https://github.com/W205614/ShopMate-AI) | Agent 按预算、配送地区和多仓库存筛选商品，通过混合检索引用商家政策。加购、取消待付款订单和申请售后均需顾客确认。 | TypeScript · Express · SQLite · Vue 3 |
+| [DeepResearch](https://github.com/WangJinyangX/DeepResearch) | Agent 检索公开网页或授权资料，起草带引用的研究报告。读者可回查原文、定向补查未回答的问题，审核通过后冻结正文、证据与发布范围。 | LangGraph · Spring Boot · Milvus |
+| [AI 旅行规划](https://github.com/WangJinyangX/langchain-trip-planner) | 通过高德 MCP 查询候选地点，模型按偏好拟定草案，求解器按预约和到离时间排程。支持自然语言局部改排与带引用的攻略问答。 | LangGraph · Spring Boot · Vue 3 |
+| [TillWeave](https://github.com/WangJinyangX/TillWeave) | 总部对比同店净销售，单列数据不全的门店。只读 Agent 按权限核对交易、商品和库存证据，店长接手异常并跟踪处理效果。 | Spring Boot · Python · PostgreSQL · Vue 3 |
+| [Causelume](https://github.com/WangJinyangX/Causelume) | 冻结 Prometheus 指标和 Loki 日志，供 HolmesGPT 只读分析。值班人员核查推断依据并验证恢复，评测时可回放固定证据对比模型。 | Spring Boot · HolmesGPT · Prometheus · Loki |
+| [ManuLattice](https://github.com/WangJinyangX/ManuLattice) | 从客户订单追踪备料、生产和分批交付。调查助手依据授权业务记录分析缺料、交期风险和质量异常，可沿批次关系回查证据。 | Spring Boot · FastAPI · PostgreSQL · Vue 3 |
+| [ShopMate-AI](https://github.com/WangJinyangX/ShopMate-AI) | Agent 按预算、配送地区和多仓库存筛选商品，通过混合检索引用商家政策。加购、取消待付款订单和申请售后均需顾客确认。 | TypeScript · Express · SQLite · Vue 3 |
 
 ## 🔭 Focus
 
@@ -49,7 +49,7 @@
 | [RAGFlow](https://github.com/infiniflow/ragflow) | 展示被相似度阈值过滤的候选数和高分样例，排查空结果。 | [#23692](https://github.com/infiniflow/ragflow/pull/23692) | 🟢 Open |
 | [Haystack Core Integra&shy;tions](https://github.com/deepset-ai/haystack-core-integrations) | 修复 FAISS 按条件更新时误改其他文档元数据的问题。 | [#4487](https://github.com/deepset-ai/haystack-core-integrations/pull/4487) | 🟢 Open |
 
-[查看全部上游 PR](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AW205614+-user%3AW205614&type=pullrequests)
+[查看全部上游 PR](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AWangJinyangX+-user%3AWangJinyangX&type=pullrequests)
 
 ## 🛠 Tech Stack
 
@@ -67,7 +67,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/W205614/W205614/output/github-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/W205614/W205614/output/github-snake.svg" width="800" alt="基于 GitHub 公开贡献日历生成的贪吃蛇动画">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WangJinyangX/WangJinyangX/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/WangJinyangX/WangJinyangX/output/github-snake.svg" width="800" alt="基于 GitHub 公开贡献日历生成的贪吃蛇动画">
   </picture>
 </p>
