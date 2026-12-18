@@ -6,7 +6,7 @@ RAGFlow 的开源引擎把文档解析、全文与向量检索、带原文引用
 
 ## 🛠 代表案例 · 两个终点要结果，同一个 Agent 却跑了两遍
 
-[PR #23717](https://github.com/infiniflow/ragflow/pull/23717) · 🟣&nbsp;Merged
+[问题 Issue #23705](https://github.com/infiniflow/ragflow/issues/23705) · [修复 PR #23717](https://github.com/infiniflow/ragflow/pull/23717) · 🟣&nbsp;Merged
 
 一个工作流接了两个并行输出：一个拿答案，另一个拿推理。它们读的是同一个 Agent，但各自打开结果时都可能启动一次执行，连模型和工具也跟着跑两遍。
 

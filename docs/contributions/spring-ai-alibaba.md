@@ -6,7 +6,7 @@
 
 ## 🛠 代表案例 · 限额是 1，却发了 3 次请求
 
-[PR #5219](https://github.com/alibaba/spring-ai-alibaba/pull/5219) · 🟣&nbsp;Merged
+[问题 Issue #5214](https://github.com/alibaba/spring-ai-alibaba/issues/5214) · [修复 PR #5219](https://github.com/alibaba/spring-ai-alibaba/pull/5219) · 🟣&nbsp;Merged
 
 把一轮的模型调用限额设成 1，服务连续返回两次 HTTP 503，普通 Agent 的重试拦截器却发出了第 2 次和第 3 次请求。更麻烦的是，最终失败后，同一会话的下一轮还有可能重新拿到完整预算。
 
@@ -18,9 +18,9 @@
 
 | 改动 | PR | 状态 |
 | --- | :---: | :---: |
-| **超限后，对话还能接下去**：报错前先记录被拒绝的工具结果，恢复后不重新执行。 | [#5218](https://github.com/alibaba/spring-ai-alibaba/pull/5218) | 🟣&nbsp;Merged |
-| **自循环也得按轮暂停**：每轮都执行 `interruptAfter`，恢复后从保存的位置继续。 | [#5217](https://github.com/alibaba/spring-ai-alibaba/pull/5217) | 🟣&nbsp;Merged |
-| **换了重试策略，预算不重算**：校正输出、策略回退和上下文压缩共用同一调用限额。 | [#5210](https://github.com/alibaba/spring-ai-alibaba/pull/5210) | 🟣&nbsp;Merged |
-| **同一会话不再互相覆盖**：同一会话的重叠运行会被拒绝；不同会话仍能并行。 | [#5208](https://github.com/alibaba/spring-ai-alibaba/pull/5208) | 🟣&nbsp;Merged |
+| **超限后，对话还能接下去**：报错前先记录被拒绝的工具结果，恢复后不重新执行。 [Issue #5215](https://github.com/alibaba/spring-ai-alibaba/issues/5215) | [#5218](https://github.com/alibaba/spring-ai-alibaba/pull/5218) | 🟣&nbsp;Merged |
+| **自循环也得按轮暂停**：每轮都执行 `interruptAfter`，恢复后从保存的位置继续。 [Issue #5216](https://github.com/alibaba/spring-ai-alibaba/issues/5216) | [#5217](https://github.com/alibaba/spring-ai-alibaba/pull/5217) | 🟣&nbsp;Merged |
+| **换了重试策略，预算不重算**：校正输出、策略回退和上下文压缩共用同一调用限额。 [Issue #5209](https://github.com/alibaba/spring-ai-alibaba/issues/5209) | [#5210](https://github.com/alibaba/spring-ai-alibaba/pull/5210) | 🟣&nbsp;Merged |
+| **同一会话不再互相覆盖**：同一会话的重叠运行会被拒绝；不同会话仍能并行。 [Issue #4489](https://github.com/alibaba/spring-ai-alibaba/issues/4489) | [#5208](https://github.com/alibaba/spring-ai-alibaba/pull/5208) | 🟣&nbsp;Merged |
 
 想看表格之外的记录？[查看我在本项目提交的全部 PR](https://github.com/alibaba/spring-ai-alibaba/pulls?q=is%3Apr%20author%3AWangJinyangX)，也包括尚未合并的改动。
