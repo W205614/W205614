@@ -39,9 +39,9 @@
 
 ## 🌱 Open Source Contributions
 
-- [**Spring AI Alibaba**](https://github.com/alibaba/spring-ai-alibaba) · 面向 Java 开发者的 Agent 应用框架，支持工作流编排、工具调用和会话状态管理。 [查看贡献](docs/contributions/spring-ai-alibaba.md)
-- [**RAGFlow**](https://github.com/infiniflow/ragflow) · 面向文档检索与问答的开源 RAG 引擎，也支持 Agent 工作流。 [查看贡献](docs/contributions/ragflow.md)
-- [**Haystack Core Integrations**](https://github.com/deepset-ai/haystack-core-integrations) · Haystack 的官方集成仓库，提供模型、向量存储和检索组件。 [查看贡献](docs/contributions/haystack-core-integrations.md)
+- [**Spring AI Alibaba**](https://github.com/alibaba/spring-ai-alibaba) · Agentic AI Framework for Java Developers · [查看贡献](docs/contributions/spring-ai-alibaba.md)
+- [**RAGFlow**](https://github.com/infiniflow/ragflow) · An agent-native database built on a Retrieval-Augmented Generation (RAG) engine · [查看贡献](docs/contributions/ragflow.md)
+- [**Haystack Core Integrations**](https://github.com/deepset-ai/haystack-core-integrations) · Additional packages that extend Haystack with components and document stores · [查看贡献](docs/contributions/haystack-core-integrations.md)
 
 [查看全部上游 PR](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AWangJinyangX+-user%3AWangJinyangX&type=pullrequests)
 
