@@ -1,8 +1,8 @@
-<sub>🌱 <a href="https://github.com/WangJinyangX#user-content--open-source-contributions">主页开源贡献</a></sub>
+<sub><a href="https://github.com/WangJinyangX#user-content--open-source-contributions">主页开源贡献</a></sub>
 
-# 🔎 RAGFlow
+# 🔎 [RAGFlow](https://github.com/infiniflow/ragflow)
 
-[RAGFlow 的开源引擎](https://github.com/infiniflow/ragflow)把文档解析、全文与向量检索、带原文引用的问答串成一条流程。可以拿它把 PDF 等资料做成可查原文的知识库，也可以用 Agent 工作流把检索、模型和外部工具接到一起。
+RAGFlow 的开源引擎把文档解析、全文与向量检索、带原文引用的问答串成一条流程。可以拿它把 PDF 等资料做成可查原文的知识库，也可以用 Agent 工作流把检索、模型和外部工具接到一起。
 
 > 这两次改动都发生在 Agent 输出端：推理和答案各走各的，多个输出也不用让模型重复干活。
 
