@@ -1,10 +1,14 @@
 <sub><a href="https://github.com/WangJinyangX#user-content--open-source-contributions">主页开源贡献</a></sub>
 
-🔍 [**HolmesGPT**](https://github.com/HolmesGPT/holmesgpt)
+# 🔍 HolmesGPT
+
+[上游仓库](https://github.com/HolmesGPT/holmesgpt)
 
 收到一条服务异常告警后，值班工程师往往要来回查 Kubernetes 事件、Prometheus 指标和应用日志。HolmesGPT 是面向这类场景的 SRE 调查 Agent：它通过工具集查询配置好的数据源，把原本分散的排查步骤串起来，并据收集到的信息给出调查结果。
 
 **我提交的改动**关注调查过程的几处边界：重复工具调用的判断、图像上下文计数，以及健康检查暂停和恢复时怎样处理排队任务。
+
+## 贡献记录
 
 | 贡献内容 | Issue / PR | 状态 |
 | --- | --- | :---: |
