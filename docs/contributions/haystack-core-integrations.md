@@ -1,6 +1,6 @@
 <sub><a href="https://github.com/WangJinyangX#user-content--open-source-contributions">主页开源贡献</a></sub>
 
-# 🧩 [Haystack Core Integrations](https://github.com/deepset-ai/haystack-core-integrations)
+🧩 [**Haystack Core Integrations**](https://github.com/deepset-ai/haystack-core-integrations)
 
 这是 Haystack 的官方集成仓库。各集成以独立 Python 包发布，按需把模型服务、文档存储或向量数据库接进现有的检索与问答流程。比如用 Valkey 组件存储文档、召回相近向量，并把评分交给后续排序。
 

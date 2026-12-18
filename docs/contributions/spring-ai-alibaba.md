@@ -1,6 +1,6 @@
 <sub><a href="https://github.com/WangJinyangX#user-content--open-source-contributions">主页开源贡献</a></sub>
 
-# 🌱 [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba)
+🌱 [**Spring AI Alibaba**](https://github.com/alibaba/spring-ai-alibaba)
 
 这是一个面向 Spring 应用的 Agent 框架，用来把模型、工具和多步骤流程接进 Java 服务。Agent Framework 负责工具调用、结构化输出和上下文管理；Graph 负责流程分支与状态保存，遇到需要人工审核的步骤可以暂停，确认后再继续。
 
