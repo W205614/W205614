@@ -1,8 +1,8 @@
 # 🧩 Haystack Core Integrations
 
-一条 Haystack 检索链可以保持不变，下面的文档存储、向量索引或模型服务却可能完全不同。[Haystack Core Integrations](https://github.com/deepset-ai/haystack-core-integrations) 把这些对接做成独立发布的 Python 包，例如 `valkey-haystack` 和 `faiss-haystack`。对接的难点不只是接口能调用，还要让分数、过滤条件和更新结果符合调用方的预期。
+　　一条 Haystack 检索链可以保持不变，下面的文档存储、向量索引或模型服务却可能完全不同。[Haystack Core Integrations](https://github.com/deepset-ai/haystack-core-integrations) 把这些对接做成独立发布的 Python 包，例如 `valkey-haystack` 和 `faiss-haystack`。对接的难点不只是接口能调用，还要让分数、过滤条件和更新结果符合调用方的预期。
 
-**我的贡献**落在这两处：已合并 Dragonfly 检索评分的兼容修复；另提交了 FAISS 过滤更新的修复，避免修改一条文档时连带改写另一条。
+　　**我的贡献**落在这两处：已合并 Dragonfly 检索评分的兼容修复；另提交了 FAISS 过滤更新的修复，避免修改一条文档时连带改写另一条。
 
 ## 🛠️ 贡献记录
 

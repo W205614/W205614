@@ -1,8 +1,8 @@
 # 🌱 Spring AI Alibaba
 
-当 Java Agent 不再是「问一次、答一次」，而要反复调用工具、按结果决定下一步，还要等人工确认，就需要管理整个执行过程。[Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) 把这件事分成两层：Agent Framework 管模型、工具和上下文如何协作；底层 Graph 则把流程写成带状态的节点和分支，保存检查点，让长任务能暂停、恢复。
+　　当 Java Agent 不再是「问一次、答一次」，而要反复调用工具、按结果决定下一步，还要等人工确认，就需要管理整个执行过程。[Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) 把这件事分成两层：Agent Framework 管模型、工具和上下文如何协作；底层 Graph 则把流程写成带状态的节点和分支，保存检查点，让长任务能暂停、恢复。
 
-**我的贡献**集中在 Agent 的执行边界：模型重试要计入预算，工具超限后仍能从检查点恢复，同一会话的并发运行不能互相覆盖。
+　　**我的贡献**集中在 Agent 的执行边界：模型重试要计入预算，工具超限后仍能从检查点恢复，同一会话的并发运行不能互相覆盖。
 
 ## 🛠️ 贡献记录
 
