@@ -4,7 +4,7 @@ Haystack 的官方集成仓库，提供模型、向量存储和检索组件。
 
 我的贡献解决了 Dragonfly 与 Valkey 在结果字段上的兼容差异。
 
-[← 返回主页开源贡献](https://github.com/WangJinyangX#user-content--open-source-contributions) · [查看该项目里我提交的全部 PR](https://github.com/deepset-ai/haystack-core-integrations/pulls?q=is%3Apr%20author%3AWangJinyangX)
+[返回主页开源贡献](https://github.com/WangJinyangX#user-content--open-source-contributions) · [查看该项目里我提交的全部 PR](https://github.com/deepset-ai/haystack-core-integrations/pulls?q=is%3Apr%20author%3AWangJinyangX)
 
 ## 已合并的贡献
 

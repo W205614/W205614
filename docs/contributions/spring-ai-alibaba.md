@@ -4,7 +4,7 @@
 
 我的贡献集中在 Agent 的运行边界：模型重试怎么算、工具超限后怎么恢复，以及同一会话如何避免并发覆盖。
 
-[← 返回主页开源贡献](https://github.com/WangJinyangX#user-content--open-source-contributions) · [查看该项目里我提交的全部 PR](https://github.com/alibaba/spring-ai-alibaba/pulls?q=is%3Apr%20author%3AWangJinyangX)
+[返回主页开源贡献](https://github.com/WangJinyangX#user-content--open-source-contributions) · [查看该项目里我提交的全部 PR](https://github.com/alibaba/spring-ai-alibaba/pulls?q=is%3Apr%20author%3AWangJinyangX)
 
 ## 已合并的贡献
 

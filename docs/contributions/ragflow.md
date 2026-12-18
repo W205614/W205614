@@ -4,7 +4,7 @@
 
 我的贡献集中在 Agent 输出：把推理与答案正确拆开，避免并行消息重复执行同一个 Agent。
 
-[← 返回主页开源贡献](https://github.com/WangJinyangX#user-content--open-source-contributions) · [查看该项目里我提交的全部 PR](https://github.com/infiniflow/ragflow/pulls?q=is%3Apr%20author%3AWangJinyangX)
+[返回主页开源贡献](https://github.com/WangJinyangX#user-content--open-source-contributions) · [查看该项目里我提交的全部 PR](https://github.com/infiniflow/ragflow/pulls?q=is%3Apr%20author%3AWangJinyangX)
 
 ## 已合并的贡献
 
