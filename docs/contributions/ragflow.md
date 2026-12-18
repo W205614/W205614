@@ -1,10 +1,6 @@
-<sub><a href="https://github.com/WangJinyangX#user-content--open-source-contributions">主页开源贡献</a></sub>
-
 # 🔎 RAGFlow
 
-[上游仓库](https://github.com/infiniflow/ragflow)
-
-把 PDF 里的一张表变成可追溯的回答，不只是把文字交给模型。RAGFlow 将文档解析、分块和索引接到全文与向量混合检索，再把召回内容的出处带回答案；读者可以点开引用核对原文。它也提供 Agent 工作流，把检索、模型和工具串进一项多步骤任务。
+把 PDF 里的一张表变成可追溯的回答，不只是把文字交给模型。[RAGFlow](https://github.com/infiniflow/ragflow) 将文档解析、分块和索引接到全文与向量混合检索，再把召回内容的出处带回答案；读者可以点开引用核对原文。它也提供 Agent 工作流，把检索、模型和工具串进一项多步骤任务。
 
 **我的贡献**主要涉及检索结果和 Agent 输出：同一个 Agent 被两个并行输出读取时只执行一次，推理与答案分开返回；另外提交了父分块分页和检索诊断方面的改动。
 

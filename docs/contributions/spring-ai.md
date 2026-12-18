@@ -1,10 +1,6 @@
-<sub><a href="https://github.com/WangJinyangX#user-content--open-source-contributions">主页开源贡献</a></sub>
-
 # 🍃 Spring AI
 
-[上游仓库](https://github.com/spring-projects/spring-ai)
-
-在 Spring 应用里接入模型，不只是调用一次 API：每轮请求还可能要读会话历史、补检索结果、执行工具，再把结果交回模型。Spring AI 提供统一的模型和向量存储接口，并通过 `ChatClient` 的 Advisor 链把这些行为组合起来，让业务代码不用各自维护一套调用流程。
+在 Spring 应用里接入模型，不只是调用一次 API：每轮请求还可能要读会话历史、补检索结果、执行工具，再把结果交回模型。[Spring AI](https://github.com/spring-projects/spring-ai) 提供统一的模型和向量存储接口，并通过 `ChatClient` 的 Advisor 链把这些行为组合起来，让业务代码不用各自维护一套调用流程。
 
 **我提交的改动**主要涉及这条请求链：工具结果与调用 ID 如何配对，检索增强后的文本如何在下一轮重放，以及文档读取和查询去重。
 
