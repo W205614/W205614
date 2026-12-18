@@ -39,13 +39,13 @@
 
 ## 🌱 Open Source Contributions
 
-按项目查看已合并的改动和验证记录。
-
 - [**Spring AI Alibaba**](https://github.com/alibaba/spring-ai-alibaba) · Agentic AI Framework for Java Developers · [查看贡献](docs/contributions/spring-ai-alibaba.md)
 - [**RAGFlow**](https://github.com/infiniflow/ragflow) · An agent-native database built on a Retrieval-Augmented Generation (RAG) engine · [查看贡献](docs/contributions/ragflow.md)
 - [**Haystack Core Integrations**](https://github.com/deepset-ai/haystack-core-integrations) · Additional packages that extend Haystack with components and document stores · [查看贡献](docs/contributions/haystack-core-integrations.md)
-
-[查看全部上游 PR](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AWangJinyangX+-user%3AWangJinyangX&type=pullrequests)
+- [**Haystack**](https://github.com/deepset-ai/haystack) · Open-source AI orchestration framework for LLM applications · [查看贡献](docs/contributions/haystack.md)
+- [**Spring AI**](https://github.com/spring-projects/spring-ai) · An Application Framework for AI Engineering · [查看贡献](docs/contributions/spring-ai.md)
+- [**HolmesGPT**](https://github.com/HolmesGPT/holmesgpt) · SRE Agent · CNCF Sandbox Project · [查看贡献](docs/contributions/holmesgpt.md)
+- [**LangGraph**](https://github.com/langchain-ai/langgraph) · Framework for building resilient agents · [查看贡献](docs/contributions/langgraph.md)
 
 ## 🛠 Tech Stack
 
