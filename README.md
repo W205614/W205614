@@ -39,16 +39,36 @@
 
 ## 🌱 Open Source Contributions
 
-| 开源项目 | 贡献内容 | PR | 状态 |
-| --- | --- | --- | --- |
-| [Haystack Core Integrations](https://github.com/deepset-ai/haystack-core-integrations) | 修复 Dragonfly 向量评分丢失，已随包发布 | [#4470](https://github.com/deepset-ai/haystack-core-integrations/pull/4470) | 🟣 Merged |
-| [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) | 将普通模型重试计入调用预算 | [#5219](https://github.com/alibaba/spring-ai-alibaba/pull/5219) | 🟣 Merged |
-| [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) | 保存被拒绝的工具调用与结果 | [#5218](https://github.com/alibaba/spring-ai-alibaba/pull/5218) | 🟣 Merged |
-| [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) | 修复自循环漏掉中断的情况 | [#5217](https://github.com/alibaba/spring-ai-alibaba/pull/5217) | 🟣 Merged |
-| [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) | 将结构化输出重试计入调用预算 | [#5210](https://github.com/alibaba/spring-ai-alibaba/pull/5210) | 🟣 Merged |
-| [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) | 阻止同一会话并发执行覆盖检查点 | [#5208](https://github.com/alibaba/spring-ai-alibaba/pull/5208) | 🟣 Merged |
-| [RAGFlow](https://github.com/infiniflow/ragflow) | 分离接口返回的推理内容和最终答案 | [#23767](https://github.com/infiniflow/ragflow/pull/23767) | 🟣 Merged |
-| [RAGFlow](https://github.com/infiniflow/ragflow) | 并行消息共享一次 Agent 执行 | [#23717](https://github.com/infiniflow/ragflow/pull/23717) | 🟣 Merged |
+**按项目查看：** <a href="#user-content-spring-ai-alibaba">Spring AI Alibaba</a> · <a href="#user-content-ragflow">RAGFlow</a> · <a href="#user-content-haystack-core-integrations">Haystack Core Integrations</a>
+
+### Spring AI Alibaba
+
+[上游仓库](https://github.com/alibaba/spring-ai-alibaba) · [查看该项目全部 PR](https://github.com/alibaba/spring-ai-alibaba/pulls?q=is%3Apr%20author%3AWangJinyangX)
+
+| 贡献内容 | PR | 状态 |
+| --- | --- | --- |
+| 普通模型请求失败后，每次实际重试均计入本轮和会话预算。 | [#5219](https://github.com/alibaba/spring-ai-alibaba/pull/5219) | 🟣 Merged |
+| 工具批次超限时保存对应的拒绝结果，恢复会话不会重跑该批工具。 | [#5218](https://github.com/alibaba/spring-ai-alibaba/pull/5218) | 🟣 Merged |
+| 自循环节点每轮执行后按配置暂停，恢复后从保存的状态继续。 | [#5217](https://github.com/alibaba/spring-ai-alibaba/pull/5217) | 🟣 Merged |
+| 结构化输出的校正重试计入调用预算，失败后保留会话用量。 | [#5210](https://github.com/alibaba/spring-ai-alibaba/pull/5210) | 🟣 Merged |
+| 拦截同一会话的重叠执行，避免检查点覆盖历史消息。 | [#5208](https://github.com/alibaba/spring-ai-alibaba/pull/5208) | 🟣 Merged |
+
+### RAGFlow
+
+[上游仓库](https://github.com/infiniflow/ragflow) · [查看该项目全部 PR](https://github.com/infiniflow/ragflow/pulls?q=is%3Apr%20author%3AWangJinyangX)
+
+| 贡献内容 | PR | 状态 |
+| --- | --- | --- |
+| OpenAI 兼容接口在流式和非流式响应中分别返回推理内容与答案。 | [#23767](https://github.com/infiniflow/ragflow/pull/23767) | 🟣 Merged |
+| 并行终点消息共享一次 Agent 执行，各自保留完整的模板输出。 | [#23717](https://github.com/infiniflow/ragflow/pull/23717) | 🟣 Merged |
+
+### Haystack Core Integrations
+
+[上游仓库](https://github.com/deepset-ai/haystack-core-integrations) · [查看该项目全部 PR](https://github.com/deepset-ai/haystack-core-integrations/pulls?q=is%3Apr%20author%3AWangJinyangX)
+
+| 贡献内容 | PR | 状态 |
+| --- | --- | --- |
+| 修复 Dragonfly 向量评分丢失，验证 Valkey 兼容（`valkey-haystack 1.1.2`）。 | [#4470](https://github.com/deepset-ai/haystack-core-integrations/pull/4470) | 🟣 Merged |
 
 [查看全部上游 PR](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AWangJinyangX+-user%3AWangJinyangX&type=pullrequests)
 
