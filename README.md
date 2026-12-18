@@ -41,13 +41,14 @@
 
 | 开源项目 | 贡献内容 | PR | 状态 |
 | --- | --- | --- | --- |
-| [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) | 修复结构化输出重试绕过模型调用上限的问题，验证同步和流式调用。 | [#5210](https://github.com/alibaba/spring-ai-alibaba/pull/5210) | 🟣 Merged |
-| [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) | 为版本化检查点增加并发控制，避免同一会话的记录被覆盖。 | [#5208](https://github.com/alibaba/spring-ai-alibaba/pull/5208) | 🟣 Merged |
-| [RAGFlow](https://github.com/infiniflow/ragflow) | 让并行消息共享一次 Agent 执行，各自输出完整内容。 | [#23717](https://github.com/infiniflow/ragflow/pull/23717) | 🟣 Merged |
-| [Haystack Core Integra&shy;tions](https://github.com/deepset-ai/haystack-core-integrations) | 修复 Drag&shy;on&shy;fly 向量检索评分丢失问题，并在 Valkey 上回归验证。 | [#4470](https://github.com/deepset-ai/haystack-core-integrations/pull/4470) | 🟣 Merged |
-| [Haystack](https://github.com/deepset-ai/haystack) | 保留滑动窗口压缩前的重试次数，防止结构化输出重试超限。 | [#14289](https://github.com/deepset-ai/haystack/pull/14289) | 🟢 Open |
-| [RAGFlow](https://github.com/infiniflow/ragflow) | 展示被相似度阈值过滤的候选数和高分样例，排查空结果。 | [#23692](https://github.com/infiniflow/ragflow/pull/23692) | 🟢 Open |
-| [Haystack Core Integra&shy;tions](https://github.com/deepset-ai/haystack-core-integrations) | 修复 FAISS 按条件更新时误改其他文档元数据的问题。 | [#4487](https://github.com/deepset-ai/haystack-core-integrations/pull/4487) | 🟢 Open |
+| [Haystack Core Integrations](https://github.com/deepset-ai/haystack-core-integrations) | 修复 Dragonfly 向量评分丢失，已随包发布 | [#4470](https://github.com/deepset-ai/haystack-core-integrations/pull/4470) | 🟣 Merged |
+| [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) | 将普通模型重试计入调用预算 | [#5219](https://github.com/alibaba/spring-ai-alibaba/pull/5219) | 🟣 Merged |
+| [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) | 保存被拒绝的工具调用与结果 | [#5218](https://github.com/alibaba/spring-ai-alibaba/pull/5218) | 🟣 Merged |
+| [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) | 修复自循环漏掉中断的情况 | [#5217](https://github.com/alibaba/spring-ai-alibaba/pull/5217) | 🟣 Merged |
+| [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) | 将结构化输出重试计入调用预算 | [#5210](https://github.com/alibaba/spring-ai-alibaba/pull/5210) | 🟣 Merged |
+| [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) | 阻止同一会话并发执行覆盖检查点 | [#5208](https://github.com/alibaba/spring-ai-alibaba/pull/5208) | 🟣 Merged |
+| [RAGFlow](https://github.com/infiniflow/ragflow) | 分离接口返回的推理内容和最终答案 | [#23767](https://github.com/infiniflow/ragflow/pull/23767) | 🟣 Merged |
+| [RAGFlow](https://github.com/infiniflow/ragflow) | 并行消息共享一次 Agent 执行 | [#23717](https://github.com/infiniflow/ragflow/pull/23717) | 🟣 Merged |
 
 [查看全部上游 PR](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AWangJinyangX+-user%3AWangJinyangX&type=pullrequests)
 
