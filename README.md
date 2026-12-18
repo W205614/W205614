@@ -39,36 +39,7 @@
 
 ## 🌱 Open Source Contributions
 
-**按项目查看：** <a href="#user-content-spring-ai-alibaba">Spring AI Alibaba</a> · <a href="#user-content-ragflow">RAGFlow</a> · <a href="#user-content-haystack-core-integrations">Haystack Core Integrations</a>
-
-### Spring AI Alibaba
-
-[上游仓库](https://github.com/alibaba/spring-ai-alibaba) · [查看该项目全部 PR](https://github.com/alibaba/spring-ai-alibaba/pulls?q=is%3Apr%20author%3AWangJinyangX)
-
-| 贡献内容 | PR | 状态 |
-| --- | --- | --- |
-| 普通模型请求失败后，每次实际重试均计入本轮和会话预算。 | [#5219](https://github.com/alibaba/spring-ai-alibaba/pull/5219) | 🟣 Merged |
-| 工具批次超限时保存对应的拒绝结果，恢复会话不会重跑该批工具。 | [#5218](https://github.com/alibaba/spring-ai-alibaba/pull/5218) | 🟣 Merged |
-| 自循环节点每轮执行后按配置暂停，恢复后从保存的状态继续。 | [#5217](https://github.com/alibaba/spring-ai-alibaba/pull/5217) | 🟣 Merged |
-| 结构化输出的校正重试计入调用预算，失败后保留会话用量。 | [#5210](https://github.com/alibaba/spring-ai-alibaba/pull/5210) | 🟣 Merged |
-| 拦截同一会话的重叠执行，避免检查点覆盖历史消息。 | [#5208](https://github.com/alibaba/spring-ai-alibaba/pull/5208) | 🟣 Merged |
-
-### RAGFlow
-
-[上游仓库](https://github.com/infiniflow/ragflow) · [查看该项目全部 PR](https://github.com/infiniflow/ragflow/pulls?q=is%3Apr%20author%3AWangJinyangX)
-
-| 贡献内容 | PR | 状态 |
-| --- | --- | --- |
-| OpenAI 兼容接口在流式和非流式响应中分别返回推理内容与答案。 | [#23767](https://github.com/infiniflow/ragflow/pull/23767) | 🟣 Merged |
-| 并行终点消息共享一次 Agent 执行，各自保留完整的模板输出。 | [#23717](https://github.com/infiniflow/ragflow/pull/23717) | 🟣 Merged |
-
-### Haystack Core Integrations
-
-[上游仓库](https://github.com/deepset-ai/haystack-core-integrations) · [查看该项目全部 PR](https://github.com/deepset-ai/haystack-core-integrations/pulls?q=is%3Apr%20author%3AWangJinyangX)
-
-| 贡献内容 | PR | 状态 |
-| --- | --- | --- |
-| 修复 Dragonfly 向量评分丢失，验证 Valkey 兼容（`valkey-haystack 1.1.2`）。 | [#4470](https://github.com/deepset-ai/haystack-core-integrations/pull/4470) | 🟣 Merged |
+**按项目查看：** [Spring AI Alibaba](docs/contributions/spring-ai-alibaba.md) · [RAGFlow](docs/contributions/ragflow.md) · [Haystack Core Integrations](docs/contributions/haystack-core-integrations.md)
 
 [查看全部上游 PR](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AWangJinyangX+-user%3AWangJinyangX&type=pullrequests)
 
