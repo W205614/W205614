@@ -39,13 +39,13 @@
 
 ## 🌱 Open Source Contributions
 
-- [**Spring AI Alibaba**](https://github.com/alibaba/spring-ai-alibaba) · Agentic AI Framework for Java Developers
-- [**RAGFlow**](https://github.com/infiniflow/ragflow) · An agent-native database built on a Retrieval-Augmented Generation (RAG) engine
-- [**Haystack Core Integrations**](https://github.com/deepset-ai/haystack-core-integrations) · Additional packages that extend Haystack with components and document stores
-- [**Haystack**](https://github.com/deepset-ai/haystack) · Open-source AI orchestration framework for LLM applications
-- [**Spring AI**](https://github.com/spring-projects/spring-ai) · An Application Framework for AI Engineering
-- [**HolmesGPT**](https://github.com/HolmesGPT/holmesgpt) · SRE Agent · CNCF Sandbox Project
-- [**LangGraph**](https://github.com/langchain-ai/langgraph) · Framework for building resilient agents
+- [**Spring AI Alibaba**](https://github.com/alibaba/spring-ai-alibaba) · Agentic AI Framework for Java Developers · [View contributions](docs/contributions/spring-ai-alibaba.md)
+- [**RAGFlow**](https://github.com/infiniflow/ragflow) · An agent-native database built on a Retrieval-Augmented Generation (RAG) engine · [View contributions](docs/contributions/ragflow.md)
+- [**Haystack Core Integrations**](https://github.com/deepset-ai/haystack-core-integrations) · Additional packages that extend Haystack with components and document stores · [View contributions](docs/contributions/haystack-core-integrations.md)
+- [**Haystack**](https://github.com/deepset-ai/haystack) · Open-source AI orchestration framework for LLM applications · [View contributions](docs/contributions/haystack.md)
+- [**Spring AI**](https://github.com/spring-projects/spring-ai) · An Application Framework for AI Engineering · [View contributions](docs/contributions/spring-ai.md)
+- [**HolmesGPT**](https://github.com/HolmesGPT/holmesgpt) · SRE Agent · CNCF Sandbox Project · [View contributions](docs/contributions/holmesgpt.md)
+- [**LangGraph**](https://github.com/langchain-ai/langgraph) · Framework for building resilient agents · [View contributions](docs/contributions/langgraph.md)
 
 ## 🛠 Tech Stack
 
